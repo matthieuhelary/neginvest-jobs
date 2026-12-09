@@ -51,15 +51,20 @@ Le groupe grandit vite : nouveaux collaborateurs, nouveaux sites, nouvelles fili
 - Suivre la couverture de la protection des postes (EDR/antivirus), des mises à jour et s'assurer qu'elle est complète
 - Contribuer à la sécurité de la messagerie : authentification des domaines (SPF, DKIM, DMARC)
 - Animer la sensibilisation : parcours de formation par profil, campagnes de phishing simulé
-- Préparer les éléments de preuve pour les audits internes, l'assurance cyber et les commissaires aux comptes
 - Contribuer au traitement des incidents de premier niveau et au canal de signalement
+
+**Documentation & processus**
+
+- Rédiger et tenir à jour les procédures : arrivées et départs, gestion des accès, sauvegardes, traitement des incidents
+- Documenter les configurations et tenir le registre des décisions de sécurité
+- Constituer des preuves datées et réutilisables pour les audits internes, l'assurance cyber et les commissaires aux comptes
 
 Vous travaillerez avec l'équipe technique, les RH, la finance, les managers des marques et nos prestataires d'infogérance.
 
 ### Ce que vous apprendrez
 
 - Comment se construit un programme cybersécurité réel, de la politique à la preuve d'audit
-- Les référentiels reconnus (ANSSI, ISO 27001) appliqués à un groupe multi-sociétés et multi-pays
+- Comment s'inspirer des référentiels reconnus (ANSSI, ISO 27001) pour faire évoluer nos pratiques dans un groupe multi-sociétés et multi-pays
 - L'outillage moderne de l'entreprise : Microsoft 365, Entra ID, MDM, EDR, gestion des tickets dans Linear
 
 ---
