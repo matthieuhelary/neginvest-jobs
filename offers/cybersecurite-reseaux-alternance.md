@@ -128,4 +128,4 @@ Votre candidature sera lue par un humain (et éventuellement assistée par une I
 
 ---
 
-**Contact** : Matthieu Hélary · [matthieu@neginvest.fr](mailto:matthieu@neginvest.fr)
+**Contact** : Matthieu HELARY · [matthieu@neginvest.fr](mailto:matthieu@neginvest.fr)
