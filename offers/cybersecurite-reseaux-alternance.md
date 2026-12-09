@@ -73,7 +73,7 @@ Vous travaillerez avec l'équipe technique, les RH, la finance, les managers des
 
 ### Compétences
 
-- Bases solides en réseau : TCP/IP, VLAN, DNS, DHCP, VPN, Wi-Fi
+- Bases en réseau : TCP/IP, VLAN, DNS, DHCP, VPN, Wi-Fi
 - Administration Windows ; Active Directory ou Entra ID est un plus
 - Notions de sécurité : authentification forte, chiffrement, gestion des correctifs, principe du moindre privilège
 - Un premier contact avec le scripting (PowerShell, Bash ou Python) est apprécié
