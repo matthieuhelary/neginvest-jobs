@@ -2,7 +2,7 @@
 
 > **En bref**
 >
-> - **Mission** : alternance (BTS) en cybersécurité, administration réseau et gestion du parc, au sein d'un programme cybersécurité structuré.
+> - **Mission** : alternance (BTS) en cybersécurité, administration réseau et gestion du parc, au sein d'un programme cybersécurité structuré. Démarrage en janvier 2027.
 > - **Objectif** : industrialiser le cycle de vie des postes et des accès, et faire vivre la sécurité au quotidien pendant que le groupe s'étend en Europe.
 > - **Vous** : étudiant(e) en BTS CIEL option IR, BTS SIO SISR ou formation équivalente, curieux(se) et motivé(e) par le terrain.
 > - **Lieu** : Wasquehal (métropole lilloise), présence sur site obligatoire. Déplacements ponctuels à Strasbourg, Valence (Espagne) et dans les futurs bureaux européens.
@@ -92,6 +92,7 @@ Vous travaillerez avec l'équipe technique, les RH, la finance, les managers des
 ## 4. Modalités
 
 - **Contrat** : alternance (contrat d'apprentissage ou de professionnalisation)
+- **Démarrage** : janvier 2027
 - **Durée** : 12 à 24 mois selon votre formation
 - **Lieu** : Wasquehal (métropole lilloise, accessible en tram). **Présence sur site obligatoire** (pas de télétravail).
 - **Déplacements** : ponctuels à Strasbourg, Valence (Espagne) et éventuellement d'autres bureaux européens. Frais pris en charge.
@@ -111,13 +112,14 @@ Dans votre email :
 
 - Votre CV (PDF)
 - Quelques lignes sur votre parcours, votre formation et pourquoi ce poste vous intéresse
+- Le rythme de votre alternance (par exemple 2 semaines école / 2 semaines entreprise) et les dates de votre formation
 - Si vous avez déjà réalisé des projets (labo réseau, home lab, scripts, CTF, documentation…), n'hésitez pas à les mentionner ou à les lier
 
 Pas de lettre de motivation longue. Allez à l'essentiel.
 
 Votre candidature sera lue par un humain (et éventuellement assistée par une IA).
 
-**Agences et organismes de formation** : la personne candidate nous écrit directement.
+**Écoles et organismes de formation** : vous pouvez partager cette offre avec vos étudiants. La personne candidate nous écrit directement.
 
 ---
 
