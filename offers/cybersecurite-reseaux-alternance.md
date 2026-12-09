@@ -2,9 +2,9 @@
 
 > **En bref**
 >
-> - **Mission** : alternance (BTS) en cybersécurité, administration réseau et gestion du parc, au sein d'un programme cybersécurité structuré. Démarrage en janvier 2027.
+> - **Mission** : alternance en cybersécurité, administration réseau et gestion du parc, au sein d'un programme cybersécurité structuré. Démarrage en janvier 2027.
 > - **Objectif** : industrialiser le cycle de vie des postes et des accès, et faire vivre la sécurité au quotidien pendant que le groupe s'étend en Europe.
-> - **Vous** : étudiant(e) en BTS CIEL option IR, BTS SIO SISR ou formation équivalente, curieux(se) et motivé(e) par le terrain.
+> - **Vous** : étudiant(e) en informatique, réseaux ou cybersécurité (BTS, BUT, licence, école d'ingénieur…), curieux(se) et motivé(e) par le terrain.
 > - **Lieu** : Wasquehal (métropole lilloise), présence sur site obligatoire. Déplacements ponctuels à Strasbourg, Valence (Espagne) et dans les futurs bureaux européens.
 
 ---
@@ -68,8 +68,8 @@ Vous travaillerez avec l'équipe technique, les RH, la finance, les managers des
 
 ### Formation
 
-- BTS Cybersécurité, Informatique et Réseaux, Électronique – option A Informatique et Réseaux (CIEL IR)
-- Ou formation équivalente : BTS SIO option SISR, BUT Réseaux & Télécoms, etc.
+- Formation en alternance en informatique, réseaux ou cybersécurité, quel que soit le niveau
+- Par exemple : BTS CIEL option IR, BTS SIO option SISR, BUT Réseaux & Télécoms, licence professionnelle, école d'ingénieur ou Bachelor spécialisé
 
 ### Compétences
 
